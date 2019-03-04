@@ -6,5 +6,5 @@
 ```
 python eligibility.py
 ```
-5) This will generate a juniors.xls and a seniors.xls within reports/results/. These two reports can be directly copied over to Eligibility.xls, that is sent to HQ.
+5) This will generate juniors.xls and seniors.xls within reports/results/. These two reports can be directly copied over to Eligibility.xls, that is sent to HQ.
 6) Member statistics will be displayed in the terminal, such as total number of seniors, juniors, and current members
